@@ -1,0 +1,3 @@
+NOT STARTED
+Waiting for: approved floor plan, supply type and appliance list.
+No values have been assumed or invented for this stage.

@@ -1,0 +1,48 @@
+PASS  Plot is 1080 sq ft  -  30' x 36'
+PASS  No room overlaps another  -  13 spaces checked
+PASS  No wall runs through a room
+PASS  Rooms + walls fill the footprint  -  unaccounted 0.00 sq ft
+PASS  Building stays inside the plot
+PASS  V1 joins the intended spaces  -  CAR PORCH / BATH 1
+PASS  D1 joins the intended spaces  -  CAR PORCH / FAMILY LOUNGE
+PASS  D3 joins the intended spaces  -  DRESSING LOBBY / FAMILY LOUNGE
+PASS  W1 joins the intended spaces  -  FRONT WALK / STAIR HALL
+PASS  D2 joins the intended spaces  -  FRONT WALK / DRAWING ROOM
+PASS  W2 joins the intended spaces  -  FRONT WALK / DRAWING ROOM
+PASS  W3 joins the intended spaces  -  BEDROOM 1 / REAR YARD
+PASS  D7 joins the intended spaces  -  KITCHEN / REAR YARD
+PASS  W4 joins the intended spaces  -  KITCHEN / REAR YARD
+PASS  W5 joins the intended spaces  -  BEDROOM 2 / REAR YARD
+PASS  D4 joins the intended spaces  -  DRAWING ROOM / FAMILY LOUNGE
+PASS  W6 joins the intended spaces  -  DRAWING ROOM / O.T.S.
+PASS  W7 joins the intended spaces  -  FAMILY LOUNGE / O.T.S.
+PASS  V2 joins the intended spaces  -  O.T.S. / BATH 2
+PASS  O1 joins the intended spaces  -  FAMILY LOUNGE / KITCHEN
+PASS  D5 joins the intended spaces  -  FAMILY LOUNGE / BEDROOM 2
+PASS  D6 joins the intended spaces  -  BATH 2 / BEDROOM 2
+PASS  D8 joins the intended spaces  -  BATH 1 / DRESSING LOBBY
+PASS  All furniture is inside its room  -  33 items
+PASS  No furniture overlaps
+PASS  Every door swings clear of furniture  -  8 doors
+PASS  No two door swings collide
+PASS  No door swings into a wall
+PASS  1'-10" clear walking route reaches every room  -  measured with furniture in place
+PASS  Under-stair store door can be reached  -  sliding door, 2'-9" wide
+PASS  Laundry point can be reached  -  rear yard
+PASS  Two separate ways out (emergency access)  -  D1 to porch, D2 to street; D7 opens to a closed yard
+PASS  Guests reach the drawing room without entering the family area  -  separate entrance D2
+PASS  DRAWING ROOM: window area at least 10% of floor  -  54.8 sq ft = 52%
+PASS  BEDROOM 1: window area at least 10% of floor  -  25.0 sq ft = 23%
+PASS  BEDROOM 2: window area at least 10% of floor  -  27.5 sq ft = 27%
+PASS  KITCHEN: window area at least 10% of floor  -  31.5 sq ft = 47%
+PASS  BATH 1: window area at least 8% of floor  -  3.0 sq ft = 11%
+PASS  BATH 2: window area at least 8% of floor  -  4.0 sq ft = 16%
+PASS  FAMILY LOUNGE: window area at least 8% of floor  -  9.0 sq ft = 9%
+PASS  Stair is comfortable (2R+T = 23-25 in)  -  18 risers x 7.0 in, treads 10 in, 2R+T 24
+PASS  Stair reaches the roof exactly
+PASS  Stair flights are 2'-9" or wider  -  2'-10"
+PASS  Stair landing is as deep as the flight  -  2.95 ft
+PASS  Car fits with room to open doors  -  5.8 x 14.7 ft car in 10.8 x 16.5 ft porch
+
+45 passed, 0 failed
+Areas (sq ft): covered 732, porch 191, open 156

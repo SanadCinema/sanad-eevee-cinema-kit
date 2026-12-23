@@ -1,0 +1,3 @@
+NOT STARTED
+Waiting for: soil report (bearing capacity, soil type, groundwater) and structural loads.
+No values have been assumed or invented for this stage.

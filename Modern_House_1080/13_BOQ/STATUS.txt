@@ -1,0 +1,3 @@
+PARTLY STARTED
+The workbook holds architectural quantities only, with rates left blank for dated local prices.
+The full BOQ waits for approved architectural, structural and services drawings.
